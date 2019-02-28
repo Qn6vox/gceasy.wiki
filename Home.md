@@ -7,5 +7,5 @@
 * [注册登录重置密码]()
 * [配置分发](https://github.com/6yue4me/gceasy/wiki/%E9%85%8D%E7%BD%AE%E5%88%86%E5%8F%91)
 * [日志分析]()
-* [历史记录]()
+* [历史记录](https://github.com/6yue4me/gceasy/wiki/%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95)
 * [小提示]()
