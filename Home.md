@@ -8,4 +8,4 @@
 * [配置分发](https://github.com/6yue4me/gceasy/wiki/%E9%85%8D%E7%BD%AE%E5%88%86%E5%8F%91)
 * [日志分析](https://github.com/6yue4me/gceasy/wiki/%E6%97%A5%E5%BF%97%E5%88%86%E6%9E%90)
 * [历史记录](https://github.com/6yue4me/gceasy/wiki/%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95)
-* [小提示]()
+* [小提示](https://github.com/6yue4me/gceasy/wiki/%E5%B0%8F%E6%8F%90%E7%A4%BA)
