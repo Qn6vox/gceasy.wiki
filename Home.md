@@ -7,6 +7,6 @@
 * [配置分发](https://github.com/6yue4me/gceasy/wiki/%E9%85%8D%E7%BD%AE%E5%88%86%E5%8F%91)
 * [日志分析](https://github.com/6yue4me/gceasy/wiki/%E6%97%A5%E5%BF%97%E5%88%86%E6%9E%90)
 * [历史记录](https://github.com/6yue4me/gceasy/wiki/%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95)
-* [应用监控]()
+* [应用监控](https://github.com/6yue4me/gceasy/wiki/%E5%BA%94%E7%94%A8%E7%9B%91%E6%8E%A7)
 
 ![login](https://raw.githubusercontent.com/wiki/6yue4me/gceasy/login.png)
